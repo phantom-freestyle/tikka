@@ -19,6 +19,8 @@ with open(cost_estimator_file, "r", encoding="utf-8") as f:
 error_classifier_code = """import { TransactionOutcome } from './tx-submitter.service';
 import { TelemetryContext } from './tx-submitter.service';
 
+import utils.transport
+import utils.session
 export class ErrorClassifier {
   constructor(private rpcUrls: string[], private currentRpcIndex: number) {}
 
